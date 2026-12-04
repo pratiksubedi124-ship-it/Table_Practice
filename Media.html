@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Media</title>
+    </head>
+    <body>
+        <h1>Media in Html</h1>
+        <h2>Audio</h2>
+        <audio src="../MEDIA/sample-6s.mp3" controls loop muted>Audio Sample</audio>
+        <!-- 
+        <audio> - for audio
+        Attributes:
+        loop - loops the audio file
+        autoplay - autoplayes when it is loaded in the browser
+        muted - muted by default
+        controls - provides controls to play pause  -->
+        <h2>Video</h2>
+        <video src="../MEDIA/sample-5s.mp4" controls preload="auto" width="400px"></video>
+        <video src="../MEDIA/sample-5s.mp4" controls preload="metadata" width="400px"></video>
+        <video src="../MEDIA/sample-5s.mp4" controls preload="none" width="400px"></video>
+        <!-- Video and Audio Attribute
+            preload:
+            auto - browser downloads all media
+            meta - browser only downloads size, dimension, metadata of file
+            none - browser downloads media only when used clicks the media  
+            -->
+
+        <h2>iFrame</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3362.18249376868!2d85.33068377546728!3d27.706126976183462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a00bd8d7c1%3A0xe01225b704668023!2sLord%20Buddha%20Education%20Foundation-%20LBEF%20College%20(The%20First%20IT%20College%20of%20Nepal)!5e1!3m2!1sen!2snp!4v1796260859599!5m2!1sen!2snp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <br>
+        <br>
+        <h2>Youtube Video</h2>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/1dIxq2BbJmU?si=Vj2eVDUTxHXU4Y0y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h3>Website</h3>
+        <iframe src="https://www.lbef.org/" frameborder="0" width="500px" height="400px"></iframe>
+
+
+    </body>
+</html>
